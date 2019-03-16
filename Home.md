@@ -1,3 +1,3 @@
 # Welcome to the Sharpbullet ORM
 
-[Getting Started]()
+[Getting Started]
