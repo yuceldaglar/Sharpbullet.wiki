@@ -1,5 +1,3 @@
-# Getting Started
-
 ## How to initialize library
 To initialize Sharpbullet, minimum requirement is to initialize database connection information.
 ```c#
