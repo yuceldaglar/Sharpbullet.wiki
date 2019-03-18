@@ -6,4 +6,12 @@ Then, if we try to update that entity, Sharpbullet compares the Rowversion value
 
 This means between our read and update, this record is updated or deleted. Because every update increments the `Rowversion` value.
 
-> What is this for? Sometimes in an application more than one user can try to update the same record. This can cause data problems. Optimistic locking prevents this.
+> What is this for? Sometimes in an application, more than one user can try to update the same record. This can cause data problems. Optimistic locking prevents this.
+
+```c#
+    public class SbUpdateException : Exception
+    {
+        public Type EntityType { get; set; }
+        public int Id { get; set; }
+    }
+```
